@@ -2,88 +2,85 @@
 An AI-powered computer-use agent that automates legacy web form filling using OCR, vision-language models, browser automation and verification-based safe abort mechanisms.
 
 
-# 🤖 Computer-Use Agent for Legacy Form Filling
+# MP-01.5: Computer-Use Agent for Legacy Form Filling
 
-### Vision-Grounded Process Automation with Verification-Based Abort for Legacy Web Interfaces
+**Formal Title:** Vision-Grounded Process Automation with Verification-Based Abort for Legacy Web Interfaces
 
-**Project ID:** MP-01.5
+**Domain:** Agentic AI | Computer Vision | LLM | Forward Deployed Engineering
 
-## 📌 About the Project
+## 1. Problem Statement
 
-An AI-powered computer-use agent designed to automate structured data entry in browser-based legacy web applications where APIs are unavailable.
+Build an intelligent computer-use agent that automates structured data entry in browser-based legacy web applications where APIs are unavailable.
 
-The system extracts information from source documents, identifies corresponding fields on web interfaces, automatically enters data and verifies every entry against the original source.
+The agent reads source documents, identifies appropriate form fields, enters information and verifies the entered values against the original source.
 
-If a mismatch or low-confidence result is detected, the agent safely aborts the operation and generates an error report.
+When confidence is low or a mismatch occurs, the agent safely aborts the operation and generates an error report.
 
-## 🎯 Problem Statement
+## 2. Objectives
 
-Organizations spend significant time manually transferring information from documents into legacy web applications.
+- Automate legacy web form filling.
+- Extract information from PDFs and scanned documents.
+- Identify form fields using DOM, accessibility trees and visual grounding.
+- Verify entered information.
+- Detect incorrect entries and safely abort.
+- Measure field-level accuracy and silent wrong-entry rate.
 
-This project aims to automate that process using AI, OCR, computer vision and browser automation while prioritizing accuracy, verification and safe execution.
+## 3. Technology Stack
 
-## 🏷️ Domain
+| Category | Technology |
+|---|---|
+| Programming | Python |
+| Automation | Playwright |
+| OCR | PaddleOCR / docTR |
+| AI | Vision-Language Model, LLM |
+| Web understanding | DOM, Accessibility Tree |
+| Web application | Flask |
+| Testing | Pytest |
 
-- Agentic AI
-- Artificial Intelligence & Machine Learning
-- Computer Vision
-- Robotic Process Automation (RPA)
-- Intelligent Document Processing
+## 4. Dataset
 
-## 🛠️ Tech Stack
+- FUNSD
+- RVL-CDIP
+- Locally hosted simulated legacy government form.
 
-- **Language:** Python
-- **Browser Automation:** Playwright
-- **AI:** LLM, Vision-Language Model
-- **OCR:** PaddleOCR / docTR
-- **Web Development:** Flask, HTML, CSS, JavaScript
-- **Web Understanding:** DOM, Accessibility Tree
-- **Testing:** Pytest
-- **Version Control:** Git and GitHub
+Dataset access, licence and actual dataset statistics will be documented in DATA_CARD.md.
 
-## ⚙️ Key Features
+## 5. System Workflow
 
-- PDF and scanned document information extraction.
-- Intelligent form-field identification.
-- Automated browser-based data entry.
-- AI-based field mapping.
-- Field-level verification.
-- Confidence-based decision making.
-- Safe-abort mechanism.
-- Error and execution report generation.
+Document Input → OCR → Information Extraction → Field Mapping → Browser Automation → Verification → Safe Abort / Completion Report.
 
-## 🔄 Workflow
+## 6. Evaluation Results
 
-1. Upload source document.
-2. Extract information using OCR.
-3. Process and structure extracted data.
-4. Identify target web form fields.
-5. Map document information to form fields.
-6. Fill the form using Playwright.
-7. Verify entered values against the source.
-8. Abort safely if mismatches are detected.
-9. Generate execution report.
+| Metric | Baseline | Proposed System |
+|---|---|---|
+| Field-level accuracy | TBD | TBD |
+| Task completion rate | TBD | TBD |
+| Silent wrong-entry rate | TBD | TBD |
 
-## 📊 Evaluation Metrics
+*Results will be updated after actual experiments.*
 
-- Field-Level Accuracy
-- Task Completion Rate
-- Silent Wrong-Entry Rate
-- Verification Accuracy
-- Safe-Abort Rate
+## 7. Installation and Execution
 
-## 🌍 Applications
+Installation and execution instructions will be updated as the implementation progresses.
 
-- Government portals
-- Banking
-- Healthcare administration
-- Insurance
-- Enterprise back-office operations
+## 8. Repository Structure
 
-## 🚧 Project Status
+Refer to the project directory structure for source code, data, configurations, experiments, tests and documentation.
 
-Under Development
+## 9. Known Limitations
 
----
+To be documented after system testing and failure analysis.
 
-**Building intelligent automation with accuracy, reliability and safety.**
+## 10. Team Members & Team Number
+
+Saisha Ganesh Roham
+
+1048
+
+## 11. Project Guide
+
+Dr. Satynarayan
+
+## 12. Project Status
+
+Under Development 🚧
